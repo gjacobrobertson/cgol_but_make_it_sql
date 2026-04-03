@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: postgres:18.3-trixie
+    volumes:
+      - .:/opt/app
+    working_dir: /opt/app
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: trust
+      POSTGRES_USER: cgol
+      POSTGRES_DB: cgol
+      PGUSER: cgol
+      PGDATABASE: cgol
